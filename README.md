@@ -118,6 +118,18 @@ Se incluye un script principal para correr todo el sistema:
 ./run.sh
 ```
 
+Esto iniciara de manera predeterminada los servidores C++ y Rust respectivamente:
+
+```bash
+./build/server 4 8080  
+cargo run --release -- 4 3030
+```
+En este modo se inicia con 4 workers en los puertos 8080 y 3030
+
+Estos pueden ser iniciados manualmente como lo indica la documentacion.
+
+Tambien iniciara las pruebas en Python
+
 ### Instrucciones:
 ```bash
 chmod +x run.sh
